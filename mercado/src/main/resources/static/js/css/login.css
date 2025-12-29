@@ -1,0 +1,75 @@
+/* Estilos Gerais e Corpo */
+body {
+    font-family: 'Verdana', sans-serif; /* Usando a fonte que estava nas suas telas Java */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #008cba; /* Cor de fundo principal, similar ao azul usado na Tela de Venda */
+}
+
+/* Container principal do formulário */
+.login-container {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+}
+
+header h1 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* Grupos de Input */
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que padding não aumente a largura total */
+}
+
+/* Botão de Entrar */
+#btnEntrar {
+    width: 100%;
+    padding: 12px;
+    background-color: #009999; /* Cor do botão, combinando com o fundo do seu painel Java */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+#btnEntrar:hover {
+    background-color: #007a7a;
+}
+
+/* Mensagem de Erro */
+.erro {
+    color: #ff3333;
+    font-weight: bold;
+    margin-top: 15px;
+    display: none; /* Escondido por padrão, será exibido pelo JS */
+}

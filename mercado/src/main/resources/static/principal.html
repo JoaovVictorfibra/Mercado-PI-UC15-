@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard Principal - Sistema Mercado</title>
+    <link rel="stylesheet" href="js/css/principal.css">
+</head>
+<body>
+<div class="layout-principal">
+    <nav class="sidebar">
+        <div class="Logo-area">
+            <h2>MercadoApp</h2>
+        </div>
+
+        <ul class="Menu-nav">
+            <li><a href="venda.html" id="btnVenda">Ponto de Venda (PDV)</a></li>
+            <li><a href="cadastro_produto.html" id="BtnProdutos">Cadastro de Produtos</a></li>
+            <li><a href="registro_vendas.html" id="btnRegistro">Registro de Venda</a></li>
+            <li><a href="cadastro_funcionario.html" id="btnFuncionario">Cadastro de Funcionários</a></li>
+        </ul>
+
+        <div class="footer-sidebar">
+            <span id="usuarioLogado">Ola, Admin!</span>
+            <a href="index.html" id="btnLogout">Sair</a>
+        </div>
+    </nav>
+
+    <main class="content-area">
+        <header class="content-header">
+            <h1>Visão Geral do Sistema</h1>
+        </header>
+
+        <section class="indicadores">
+            <div class="card">
+                <h3>vendas Hoje (Simulado)></h3>
+                <p id="totalVendasDia">R$ 1.540,00</p>
+            </div>
+            <div class="card">
+                <h3>Produtos Cadastrados (Simulado)</h3>
+                <p id="TotalProdutos">145</p>
+            </div>
+            <div class="card">
+                <h3>Funcionários Ativos (Simulado)</h3>
+                <p id="totalFuncionarios">12</p>
+            </div>
+        </section>
+
+        <section class="informacoes-recentes">
+            <h2>Últimas Atividades</h2>
+            <p>Neste área, você poderia incluir um grafico simples ou uma lista das últimas 5 vendas</p>
+            <ul id="listraAtividades">
+                <li>Venda #1005 - 85,00 (PIX)</li>
+                <li>Novo produto cadastrado: Açúcar Cristal</li>
+                <li>Venda #1004 - 254,30(Credito)</li>
+            </ul>
+        </section>
+    </main>
+</div>
+
+<script src="js/principal.js"></script>
+</body>
+</html>

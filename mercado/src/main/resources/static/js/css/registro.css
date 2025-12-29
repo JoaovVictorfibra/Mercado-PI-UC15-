@@ -1,0 +1,108 @@
+/* Estilos Gerais */
+body {
+    font-family: 'Verdana', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+.main-content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #008cba;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* Área de Filtro e Busca */
+.filtro-busca {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+#inputBuscar {
+    flex-grow: 1; /* Ocupa a maior parte do espaço */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+#btnBuscar {
+    padding: 10px 15px;
+    background-color: #008cba; /* Azul principal */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnLimparFiltro {
+    padding: 10px 15px;
+    background-color: #7f8c8d; /* Cinza para limpar */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Tabela de Registros */
+.tabela-registros {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tabela-registros h2 {
+    margin-top: 0;
+    font-size: 1.3em;
+    color: #555;
+    padding-bottom: 10px;
+}
+
+.table-container {
+    overflow-x: auto; /* Garante que a tabela seja responsiva */
+}
+
+#tabelaRegistros {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tabelaRegistros th, #tabelaRegistros td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#tabelaRegistros thead th {
+    background-color: #eef;
+    color: #333;
+    font-weight: bold;
+}
+
+#tabelaRegistros tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Estilo para Totais (se necessário no futuro) */
+.total-registros {
+    margin-top: 15px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Vendas</title>
+    <link rel="stylesheet" href="js/css/registro.css">
+</head>
+<body>
+<div class="main-content">
+    <h1>Registro de Vendas</h1>
+
+    <section class="filtro-busca">
+        <input type="text" id="inputBuscar" placeholder="Buscar por nome do funcionário ou ID da venda...">
+        <button id="btnBuscar">Buscar</button>
+        <button id="btnLimparFiltro">Limpar Filtro</button>
+    </section>
+
+    <section class="tabela-registros">
+        <h2>Resultados da Busca</h2>
+        <div class="table-container">
+            <table id="tabelaRegistros">
+                <thead>
+                <tr>
+                    <th>ID Venda</th>
+                    <th>Total (R$)</th>
+                    <th>Funcionário</th>
+                    <th>Pagamento</th>
+                    <th>Data/Hora</th>
+                </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</div>
+
+
+<script src="js/registro_vendas.js"></script>
+</body>
+</html>

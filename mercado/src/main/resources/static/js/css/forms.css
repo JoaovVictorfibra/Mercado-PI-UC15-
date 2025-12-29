@@ -1,0 +1,108 @@
+/* Conteúdo de css/forms.css (Reaproveitado da tela anterior) */
+
+/* Estilos Gerais para o corpo e conteúdo principal */
+body {
+    font-family: 'Verdana', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+.main-content {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #008cba;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* Container do Formulário */
+.card-form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Grupos de Input */
+.input-group {
+    width: 100%;
+    box-sizing: border-box;
+}
+/* ... (outras regras de input-group) ... */
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input, .input-group select { /* Adicionando o select aqui */
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+/* Estilo para a área de Ações (Botões) */
+.form-actions {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Estilos de Botões (verde para cadastrar, laranja para limpar) */
+#btnCadastrar {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnLimpar {
+    padding: 10px 20px;
+    background-color: #f39c12;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Feedback de Erro e Sucesso */
+.feedback-erro {
+    color: #e74c3c;
+    font-size: 0.9em;
+    display: block;
+    margin-top: 5px;
+    height: 1.2em;
+}
+
+.feedback-sucesso {
+    width: 100%;
+    color: #4CAF50;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border: 1px solid #d4edda;
+    background-color: #f7fff7;
+    border-radius: 4px;
+    display: none;
+}

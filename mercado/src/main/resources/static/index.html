@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistema Mercado</title>
+    <link rel="stylesheet" href="js/css/login.css">
+</head>
+<body>
+<div class="login-container">
+    <header>
+        <h1>Login Hi-Shin Mercado</h1>
+    </header>
+
+    <form id="formLogin">
+        <div class="input-group">
+            <label for="login">Login:</label>
+            <input type="text" id="login" name="login" required>
+        </div>
+
+        <div class="input-group">
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+        </div>
+
+        <button type="submit" id="btnEntrar">Entrar</button>
+
+        <p id="mensagemErro" class="erro"></p>
+    </form>
+</div>
+
+<script src="js/login.js"></script>
+</body>
+</html>

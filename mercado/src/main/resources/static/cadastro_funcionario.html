@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Funcionário</title>
+    <link rel="stylesheet" href="js/css/forms.css">
+</head>
+<body>
+<div class="main-content">
+    <h1>Cadastro de Novo Funcionário</h1>
+
+    <form id="formCadastroFuncionario" class="card-form">
+
+        <div class="input-group">
+            <label for="login">Login de Acesso:</label>
+            <input type="text" id="login" name="login" required placeholder="Ex: joao_vendas">
+            <span id="erro-login" class="feedback-erro"></span>
+        </div>
+
+        <div class="input-group">
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required placeholder="Mínimo 4 caracteres">
+            <span id="erro-senha" class="feedback-erro"></span>
+        </div>
+
+        <div class="input-group">
+            <label for="nivel">Nível de Acesso (Cargo):</label>
+            <select id="nivel" name="nivel" required>
+                <option value="">Selecione o Nível</option>
+                <option value="admin">Administrador</option>
+                <option value="vendedor">Vendedor</option>
+            </select>
+            <span id="erro-nivel" class="feedback-erro"></span>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" id="btnCadastrar">Cadastrar Funcionário</button>
+            <button type="button" id="btnLimpar">Limpar</button>
+        </div>
+
+        <p id="mensagemFeedback" class="feedback-sucesso"></p>
+    </form>
+</div>
+
+<script src="js/cadastro_funcionario.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html lang ="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado - Ponto de Venda</title>
+    <link rel="stylesheet" href="js/css/venda.css">
+</head>
+<body>
+<header>
+    <h1>Ponto de Venda (PDV)</h1>
+</header>
+
+<div class="container-pdv">
+    <section class ="secao-busca-produto">
+        <h2>Produto</h2>
+        <div class="bloco-busca">
+            <input type="text" id="inputPesquisar" placeholder="Pesquisar produto por nome/código...">
+            <button id ="btnBuscar">Buscar</button>
+        </div>
+
+        <div class="bloco-lista-produtos">
+            <table id="tabelaProdutos">
+                <thead>
+                <tr>
+                    <th>Código</th>
+                    <th>Nome</th>
+                    <th>Preço (R$)</th>
+                </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+
+        <div class="bloco-adicionar">
+            <label for="inputQuantidade">Quantidade:</label>
+            <input type="number" id="inputQuantidade" value="1" min="1">
+            <button id="btnAdicionarItem">adicionar à compra</button>
+        </div>
+    </section>
+
+    <section class="secao-venda">
+        <h2>Itens da Venda</h2>
+        <div class="bloco-itens-venda">
+            <table id="tabelaItensVenda">
+                <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Qtd</th>
+                    <th>Preço Unit.</th>
+                    <th>Subtotal</th>
+                </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+
+        <button id="btnRemoverItem">Remover Item Selecionar</button>
+
+        <div class="bloco-pagamento">
+            <div class="total-compra">
+                <h3>Total Compra:</h3>
+                <span id="lblTotalCompra">R$ 0.00</span>
+            </div>
+
+            <div class="campo-cliente">
+                <label for="inputNomeCliente">Nome do Cliente:</label>
+                <input type="text" id="inputNomeCliente" placeholder="Digite o nome ou deixe em branco">
+            </div>
+
+            <label for="selectFormaPagamento">Forma de Pagamento:</label>
+            <select id="selectFormaPagamento">
+                <option value="">Seleciona a Forma</option>
+                <option value="PIX">PIX</option>
+                <option value="CREDITO">Crédito</option>
+                <option value="DEBITO">Débito</option>
+                <option value="DINHEIRO">Dinheiro</option>
+            </select>
+
+            <button id="btnPagar">Finalizar Venda</button>
+        </div>
+    </section>
+</div>
+
+<script src="js/venda.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+
+/* Definições básicas de layout */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+header {
+    background-color: #008cba; /* Cor principal, similar a um azul de sistema */
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.container-pdv {
+    display: flex; /* Habilita o layout de colunas */
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 10px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.secao-busca-produto {
+    flex: 2; /* Ocupa 2/3 do espaço */
+    padding-right: 20px;
+    border-right: 1px solid #ccc;
+}
+
+.secao-venda {
+    flex: 1; /* Ocupa 1/3 do espaço */
+    padding-left: 20px;
+}
+
+/* Estilo para Tabela e Busca */
+.bloco-busca input, .bloco-busca button {
+    padding: 8px;
+    margin-right: 5px;
+}
+
+#tabelaProdutos, #tabelaItensVenda {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#tabelaProdutos th, #tabelaItensVenda th {
+    background-color: #eee;
+    padding: 10px;
+    text-align: left;
+}
+
+#tabelaProdutos td, #tabelaItensVenda td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Estilo para Adicionar Item */
+.bloco-adicionar {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bloco-adicionar input {
+    width: 60px;
+    text-align: center;
+}
+
+#btnAdicionarItem {
+    background-color: #4CAF50; /* Verde */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Estilo para o Fechamento da Venda */
+.bloco-pagamento {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px solid #008cba;
+}
+
+.total-compra {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+#lblTotalCompra {
+    color: #cc0000; /* Destaque para o valor total */
+}
+
+#btnPagar {
+    width: 100%;
+    padding: 15px;
+    background-color: #008cba;
+    color: white;
+    font-size: 1.2em;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+}
+.linha-selecionada {
+    background-color: #ffe0e0 !important; /* Rosa claro */
+    border: 2px solid #ff4d4d;
+    font-weight: bold;
+}
+
+#tabelaItensVenda tr {
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#tabelaItensVenda tr:hover {
+    background-color: #f9f9f9;
+}
+
